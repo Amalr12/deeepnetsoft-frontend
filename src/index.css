@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.hero-section {
+  background-image: url("/Rectangle 103.png");
+  height: 90vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.menu-hero {
+  background-image: url("/Rectangle 103.png");
+  height: 50vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.menu-items{
+   background-image: url("/blackbg.jpg");
+   opacity: 2;
+  height: auto;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  /* color:#b16b03249, 240)rgb(243, 148, 5)rgb(134, 81, 1)rgb(158, 96, 3)rgb(177, 107, 3) */
+}
+.menu-item-list{
+    background-image: url("/blackbg.jpg");
+  height: 50vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.items{
+      background-image: url("/itembg.png");
+  height: 50vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.dancing-script-ontime{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: italic;
+ 
+}
+.footer{
+  background-color: rgb(17, 17, 17)
+}
