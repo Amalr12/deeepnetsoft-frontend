@@ -19,7 +19,7 @@ function Header() {
                        </Link>
                         
                     </div>
-                    <div className='text-center ps-40 '>
+                    <div className='text-center ps-40 hidden md:flex'>
                           <img className='w-20' src="/Frame 532.png" alt="" />
                         </div>
               
@@ -33,7 +33,7 @@ function Header() {
 
                 <IoMenu
                     onClick={() => setOpen(!open)}
-                    className="h-7 w-7 md:hidden cursor-pointer not-odd: z-10"
+                    className="h-10 w-10 md:hidden cursor-pointer not-odd: z-10"
                 />
 
             </div>
